@@ -31,6 +31,7 @@ import { TrustModule } from './trust/trust.module';
 import { ReviewsModule } from './reviews/reviews.module';
 import { PaymentsModule } from './payments/payments.module';
 import { FlagsModule } from './flags/flags.module';
+import { CustodyDisputeModule } from './custody/disputes/dispute.module';
 import { configuration } from './config/configuration';
 import { MetricsModule } from './metrics/metrics.module';
 
@@ -78,6 +79,7 @@ import { MetricsModule } from './metrics/metrics.module';
     ReviewsModule,
     PaymentsModule,
     FlagsModule,
+    CustodyDisputeModule,
   ],
 
   controllers: [AppController],
