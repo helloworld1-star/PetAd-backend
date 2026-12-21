@@ -13,6 +13,7 @@ import { EventsModule } from './events/events.module';
 import { StellarModule } from './stellar/stellar.module';
 import { AuthModule } from './auth/auth.module';
 import { HealthModule } from './health/health.module';
+import { DisputesModule } from './disputes/disputes.module';
 import { LoggingModule } from './logging/logging.module';
 import { HttpExceptionFilter } from './common/filters/http-exception.filter';
 import { SanitizePipe } from './common/pipes/sanitize.pipe';
@@ -64,6 +65,7 @@ import { MetricsModule } from './metrics/metrics.module';
     StellarModule,
     AuthModule,
     HealthModule,
+    DisputesModule,
     LoggingModule,
     TtlCacheModule,
     JobsModule,
